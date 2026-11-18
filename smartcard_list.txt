@@ -4163,6 +4163,9 @@
 3B 6F 00 00 80 31 E0 6B 08 2E 05 02 B9 55 55 55 55 55 55
 	CAIXA (Bank)
 
+3B 6F 00 00 80 31 E0 6B 08 33 6B 02 02 55 55 55 55 55 55
+	BECU Debit Card (Bank)
+
 3B 6F 00 00 80 31 E0 6B 09 25 02 02 09 55 55 55 55 55 55
 	OCA  Card - Master Card credit card (Bank)
 
@@ -4859,9 +4862,21 @@
 	Comboios de Portugal Transit Card (Transport)
 	https://www.cp.pt/passageiros/pt/consultar-horarios/precos/cartao-cp
 
+3B 6F 00 00 80 5A 2E 13 02 00 01 01 04 B9 7A 64 82 90 00
+	Oura card for Auvergne-Rhone-Alpes region in France. Using for several public transport (Transport)
+	https://www.oura.com/
+
+3B 6F 00 00 80 5A 2E 13 02 00 01 01 04 DE 75 26 82 90 00
+	Oura card for Auvergne-Rhone-Alpes region in France. Using for several public transport (Transport)
+	https://www.oura.com/
+
 3B 6F 00 00 80 5A 2E 13 02 00 01 01 04 EF 83 42 82 90 00
 	Oùra Auvergne-Rhône-Alpes (Transport)
 	https://www.oura.com
+
+3B 6F 00 00 80 5A 2E 13 02 00 01 01 05 10 47 DD 82 90 00
+	Oura card for Auvergne-Rhone-Alpes region in France. Using for several public transport (Transport)
+	https://www.oura.com/
 
 3B 6F 00 00 80 5A 2E 13 02 00 01 01 05 5C A7 E3 82 90 00
 	OURA card, FRench isère transport (Transport)
@@ -5073,6 +5088,10 @@
 
 3B 6F 00 00 80 5A 48 80 C1 20 50 01 AE C0 02 95 82 90 00
 	Calypso SAM C1 (Transport)
+
+3B 6F 00 00 80 5A 50 13 02 15 01 01 7F 30 C1 65 82 90 00
+	Oura card for Auvergne-Rhone-Alpes region in France. Using for several public transport (Transport)
+	https://www.oura.com/
 
 3B 6F 00 00 80 5A 50 2F C4 15 32 01 79 D7 C8 8E 82 90 00
 	Belgian Rail MOBIB transportation card (Transport)
@@ -11541,6 +11560,9 @@
 3B 9F 95 81 31 FE 9F 00 66 46 53 05 10 52 39 71 DF 00 00 03 90 00 EB
 	Feitian ePass2003 (PKI)
 
+3B 9F 95 81 31 FE 9F 00 66 46 53 05 10 52 39 71 DF 00 00 59 00 00 21
+	NC-CA in Vietnam (PKI)
+
 3B 9F 95 81 31 FE 9F 00 66 46 53 05 10 52 39 71 DF 00 00 60 00 00 18
 	USB TOKEN (PKI)
 
@@ -12927,6 +12949,9 @@
 3B 9F 97 C0 0A 3F C6 82 80 31 E0 73 FE 21 1F 65 D0 02 33 14 A5 81 0F E0
 	Flexiroam SIM card (Telecommunication)
 	https://www.flexiroam.com/
+
+3B 9F 97 C0 0A 3F C6 82 80 31 E0 73 FE 21 1F 65 D0 02 33 16 43 81 0F 04
+	Thales SGP.32 eUICC (Telecommunication)
 
 3B 9F 97 C0 0A 3F C6 A0 80 31 E0 73 FE 21 1B 65 D0 01 74 0E EB 81 0F D6
 	Verizon 4G LTE Micro SIM (Telecommunication)
@@ -15828,6 +15853,10 @@
 3B FA 13 00 00 81 71 FE 42 00 43 4F 49 46 43 32 56 31 2E 31 AF
 	Castles Technology Partner Self Signing Card (Other)
 
+3B FA 13 00 FF 10 00 00 31 C1 73 C8 40 00 00 90 00
+	Youtrip Thailand Travel Card (Powered by Kasikorn Bank) (Bank)
+	https://www.you.co/th/
+
 3B FA 13 00 FF 81 31 80 45 00 31 C1 73 C0 01 00 00 90 00 B1
 	OpenPGP
 
@@ -17537,6 +17566,9 @@
 	French National Identity Card (eID) (eID)
 	https://www.interieur.gouv.fr/actualites/actu-du-ministere/nouvelle-carte-nationale-didentite
 
+3B FF 96 00 00 C0 0A 31 FE 43 80 31 80 65 B0 85 05 0A 25 12 0F FF 82 90 00 94
+	French CNIE Carte Nationale d'Identité Électronique (eID)
+
 3B FF 96 00 FF 81 31 FE 40 65 63 11 15 62 02 50 00 10 0A 01 65 F0 07 30 13
 	girocard (Bank)
 	https://www.meine-rvb.de
@@ -17593,6 +17625,10 @@
 
 3B FF 96 00 FF 81 31 FE 40 65 63 11 16 65 02 50 00 10 0B 24 6D 7B 07 40 C0
 	German girocard  (Bank)
+
+3B FF 96 00 FF 81 31 FE 40 65 63 11 16 65 02 50 00 10 0B 24 6D 7C 07 40 C7
+	Volksbank pur debit card (Bank)
+	https://www.volksbank-pur.de
 
 3B FF 96 00 FF 81 31 FE 40 65 63 11 16 65 02 50 00 10 0B 24 6D 86 07 40 3D
 	Harzsparkasse Debit card (Germany): ec-cash, girocard, Mastercard (Bank)
