@@ -4913,6 +4913,10 @@
 	Rav-Kav Israel (Transport)
 	https://ravkavonline.co.il
 
+3B 6F 00 00 80 5A 3B 07 06 15 01 02 79 CA 10 4E 82 90 00
+	Rav Kav (Transport)
+	https://ravkavonline.co.il/
+
 3B 6F 00 00 80 5A 3B 07 06 15 01 02 79 ED 69 05 82 90 00
 	rav-kav (Transport)
 
@@ -10137,6 +10141,9 @@
 3B 9E 94 80 1F 47 80 31 E0 73 FE 21 13 66 86 88 02 14 5B 10 09
 	V-Cell (Telecommunication)
 
+3B 9E 94 80 1F 47 80 31 E0 73 FE 21 1B 66 86 88 42 08 4B 53 0E
+	3B 9E 94 80 1F 47 80 31 E0 73 FE 21 1B 66 86 88 42 08 4B 53 0E
+
 3B 9E 94 80 1F 87 80 31 E0 73 FE 21 12 66 55 57 4E 4E 30 31 98
 	Talk 'N Text SIM Card (Telecommunication)
 	https://www.talkntext.com.ph
@@ -10630,6 +10637,9 @@
 3B 9E 96 80 1F C7 80 31 E0 73 FE 21 1B 66 D0 02 17 C9 11 00 CD
 	Vivo 4G (Other)
 
+3B 9E 96 80 1F C7 80 31 E0 73 FE 21 1B 66 D0 02 17 CA 11 00 CE
+	GiffGaff (UK) 4Ggg4 Series SIM (Telecommunication)
+
 3B 9E 96 80 1F C7 80 31 E0 73 FE 21 1B 66 D0 02 17 CD 11 00 C9
 	O2 4G SIM card (Telecommunication)
 
@@ -10767,6 +10777,10 @@
 	https://www.twilio.com/iot/super-sim-card
 	O2 Czech Republic (MCC 230 MNC 02) (Czech Republic) (Telecommunication)
 	https://www.o2.cz/
+
+3B 9E 97 80 1F C6 80 31 E0 73 FE 21 1B 66 D0 02 5E 89 15 00 C0
+	GiffGaff (UK) 5Ggg5 Series SIM (Thales DIS UK Limited) (Telecommunication)
+	https://www.giffgaff.com/sim-only-deals
 
 3B 9E 97 80 1F C6 80 31 E0 73 FE 21 1B 66 D0 02 5E 90 15 00 D9
 	SMARTY (a subsidiary of Three UK) 4G SIM Card (Telecommunication)
@@ -11823,6 +11837,7 @@
 3B 9F 96 80 1F C6 80 31 E0 73 FE 21 1B 64 41 24 71 00 82 90 00 D4
 	RWG Mobile SIM Card (Telecommunication)
 	https://www.rwgmobile.wales/rates-plans-eng-per/
+	EE 4G USIM, UK. (The Welsh entry is an MVNO) (Telecommunication)
 
 3B 9F 96 80 1F C6 80 31 E0 73 FE 21 1B 64 41 24 91 00 82 90 00 34
 	Fido Canada (Telecommunication)
@@ -11918,6 +11933,7 @@
 
 3B 9F 96 80 1F C7 80 31 E0 73 F6 21 13 67 4D 45 16 00 43 01 00 8C
 	SIM From Tuenti Móvil Spain (Telecommunication)
+	GiffGaff (UK) 4Ggg4 Series SIM (Unknown IC series) (Telecommunication)
 
 3B 9F 96 80 1F C7 80 31 E0 73 F6 21 13 67 4D 45 16 00 61 01 00 AE
 	T-Mobile USA SIM Card (Telecommunication)
@@ -12404,6 +12420,10 @@
 	SIM card of a MEO subsidiary "UZO" (Telecommunication)
 	https://www.uzo.pt/uzo/
 
+3B 9F 96 80 1F C7 80 31 E0 73 FE 21 1B 64 41 96 31 00 82 90 00 27
+	PLAY 5G prepaid SIM Poland (Telecommunication)
+	https://www.play.pl/
+
 3B 9F 96 80 1F C7 80 31 E0 73 FE 21 1B 64 41 96 51 00 82 90 00 47
 	Orange SIM Card (Telecommunication)
 
@@ -12417,6 +12437,7 @@
 	Sim card Team Telecom Armenia (Telecommunication)
 	https://www.telecomarmenia.am/hy/
 	SIM card issued by Serbian MTS (Telecommunication)
+	OEM "0715 - Commercial SE-SE Triple" SIM (IDEMIA) with Swedish 8946 ICCID (Telecommunication)
 
 3B 9F 96 80 1F C7 80 31 E0 73 FE 21 1B 64 50 07 71 00 82 90 00 E7
 	vodafone sim card (Telecommunication)
@@ -12854,6 +12875,9 @@
 3B 9F 97 80 1F C7 80 31 E0 73 FE 21 13 67 98 07 02 36 01 01 01 73
 	Vodafone Czech Republic (MCC 230 MNC 03) (Czech Republic) (Telecommunication)
 	https://www.vodafone.cz/
+
+3B 9F 97 80 1F C7 80 31 E0 73 FE 21 13 67 98 08 01 09 03 01 03 40
+	GiffGaff (UK) 4Ggg8 Series SIM (IDEMIA) (Telecommunication)
 
 3B 9F 97 80 1F C7 80 31 E0 73 FE 21 13 67 98 08 01 12 04 01 04 5B
 	Tmobile Sim card  (Telecommunication)
@@ -13838,6 +13862,9 @@
 3B DA 18 02 C1 0A 31 FE 58 4B 53 77 69 73 73 53 69 67 6E A9
 	SuisseID Post - ATOS CardOS 4.x (eID)
 	https://postsuisseid.ch/
+
+3B DA 18 FF 81 91 FE 1F C3 48 73 6D 43 61 72 64 30 30 32 5F
+	JCOP4 card from aliexpress seller (JavaCard)
 
 3B DA 18 FF 81 91 FE 1F C3 50 49 44 45 4D 4B 45 59 53 32 6C
 	Kensington VeriMark NFC+ USB-C Security Key (PKI)
@@ -16850,6 +16877,10 @@
 	TOKEN2 FIDO2 Security Key(0204),Bio3 Dual with FIDO + PGP 01 00 (Other)
 	https://www.token2.com/shop/product/token2-pin-bio3-fido2-security-key-with-biometric-authentication
 
+3B FF 18 00 00 81 01 86 8E 02 04 60 00 60 35 31 31 37 38 39 35 32 6D
+	Token2 PIN+Bio3 FIDO2 Security Key with Biometric Authentication (Other)
+	https://www.token2.com/products/token2-pin-bio3-fido2-security-key-with-biometric-authentication
+
 3B FF 18 00 00 81 01 86 8E 02 04 60 00 60 39 36 38 32 32 35 34 37 68
 	Token2 PIN+Bio3 FIDO2 Security Key with Biometric Authentication (Other)
 	https://www.token2.com/shop/product/token2-pin-bio3-fido2-security-key-with-biometric-authentication
@@ -17036,6 +17067,9 @@
 
 3B FF 18 00 FF 81 31 FE 41 65 63 11 16 71 01 56 00 0F 04 04 60 89 57 11 90
 	German girocard + maestro (Bank)
+
+3B FF 18 00 FF 81 31 FE 41 65 63 11 16 71 01 56 00 0F 07 0C F0 83 67 10 30
+	comdirect bank girocard (Bank)
 
 3B FF 18 00 FF 81 31 FE 41 65 63 11 16 71 01 56 00 0F 08 0C 60 5B 57 11 46
 	Banking card with Debit card functionality (Bank)
@@ -17741,6 +17775,10 @@
 
 3B FF 96 00 FF 81 31 FE 40 65 63 1D 03 86 01 56 00 02 03 0C 21 55 01 10 39
 	VR Bank Germany (Bank)
+
+3B FF 96 00 FF 81 31 FE 40 65 63 1D 03 86 01 56 00 02 12 0C 41 62 01 10 7F
+	"MasterCard" credit card  - issued by german bank "DZ Bank"  (Bank)
+	https://www.mastercard.com/de/de/personal/get-support.html
 
 3B FF 96 00 FF 81 31 FE 40 65 63 1D 03 86 01 56 00 02 13 0A F1 47 01 10 ED
 	girocard, Debit card issued by ING (Germany) (Bank)
