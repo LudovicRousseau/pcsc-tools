@@ -5926,12 +5926,19 @@
 3B 7F 11 00 00 80 31 C0 52 3B C7 64 06 96 18 62 83 83 90 00
 	Triodos Bank Visa Classic (Bank)
 
+3B 7F 11 00 00 80 59 49 44 65 61 6C 5F 31 2E 36 83 01 90 00
+	Professional eID card French Ministry of Justice (eID)
+
 3B 7F 12 00 00 44 56 4E 20 54 45 43 48 20 52 65 76 35 33 76
 	Chinese cable TV JETCAS card (DVN)
 
 3B 7F 12 00 00 44 56 4E 20 54 45 43 48 20 52 65 76 35 33 94
 	Hangzhou HDTV V4.0 Subscription Card (Pay TV)
 	https://www.wasu.com/
+
+3B 7F 13 00 00 57 69 4C 4C 55 00 0B 00 00 00 00 20 24 04 09
+	China Merchants Bank (CMB) Debit Mastercard (Bank)
+	https://www.cmbchina.com/
 
 3B 7F 13 00 00 80 31 C0 52 02 0F 64 02 B3 02 70 83 83 90 00
 	Banco Bradesco ELO (Brazil) (Bank)
@@ -6500,6 +6507,8 @@
 	Greater Toronto/Hamilton/Ottawa PRESTO contactless fare card
 	http://en.wikipedia.org/wiki/Presto_card
 	Electric vehicle charging card of the EMSP EnBW Energie Baden-Württemberg AG, Tarif ADAC e-Charge, Germany
+	Urbana transport card (Transport)
+	https://urbana.jhl.si/
 
 3B 81 80 01 81 81
 	Ticket (Transport)
@@ -6633,6 +6642,8 @@
 
 3B 84 80 01 80 82 90 00 97
 	German passport (passport)
+	Personalausweis (German Identity Card) (eID)
+	https://personalausweisportal.de
 
 3B 85 00 12 02 01 00 96
 	GSM-SIM Victorvox D1 (900MHz)
@@ -7042,6 +7053,10 @@
 3B 88 80 01 00 00 00 00 11 71 71 00 18
 	Contactless card to handle personal travel tickets in the Britany area. Used by several travel operators like SNCF TER Bretagne, STAR in Rennes, BIBUS in Brest,.... (Transport)
 
+3B 88 80 01 00 00 00 00 11 71 A1 00 C8
+	CTS Badgéo Multi (Transport)
+	https://www.cts-strasbourg.eu/en/faq/badgeo-card-and-contactless-ticket/details/What-is-a-Badgeo-Multi-card-for/
+
 3B 88 80 01 00 00 00 00 11 81 81 00 18
 	Rav Kav (Transport)
 	https://ravkavonline.co.il/he/
@@ -7052,6 +7067,10 @@
 3B 88 80 01 00 00 00 00 33 81 91 00 2A
 	Regional services for Lombardy (Italy) (Other)
 	http://www.crs.regione.lombardia.it/
+
+3B 88 80 01 00 00 00 00 33 81 A1 00 1A
+	La Carte Lignes d'Azur (Transport)
+	https://www.lignesdazur.com/titres-et-tarifs/ma-carte-lignes-dazur/
 
 3B 88 80 01 00 00 00 00 77 81 91 00 6E
 	Ireland EPassport (passport)
@@ -7086,6 +7105,8 @@
 3B 88 80 01 00 00 00 00 91 81 71 00 68
 	PassPass card (Transport)
 	https://www.passpass.fr/fr/e-boutique/achat-carte
+	fluo Grand-Est Carte Simplicités (Transport)
+	https://www.fluo.grandest.fr/carte-simplicites/
 
 3B 88 80 01 00 00 00 00 91 81 C1 00 D8
 	Driving License card of Japan (NFC type-B) (eID)
@@ -7146,6 +7167,8 @@
 	NXP JCOP 31 V2.2 36K - RFID I/F
 	Barclaycard Visa Wave & Pay - RFID I/F
 	CIBC Visa
+	Pecunpay Spain Yi An UnionPay debit card (Bank)
+	https://www.yianpay.es/
 
 3B 88 80 01 00 73 C8 40 13 00 90 00 71
 	Nokia 6131 NFC phone
@@ -8216,6 +8239,10 @@
 3B 8C 80 01 50 54 67 13 79 00 00 00 00 F7 81 C1 B3
 	Tessera Sanitaria italian health care card (HealthCare)
 
+3B 8C 80 01 50 59 7F 84 01 E1 F3 5E 11 77 81 A1 F4
+	Electronic ID from Spanish Goverment (eID)
+	https://www.dnielectronico.es/PortalDNIe/
+
 3B 8C 80 01 50 5C 4B 71 A1 52 74 53 43 77 81 83 D9
 	RUTOKEN ECP 3.0 (PKI)
 	https://www.rutoken.ru/products/catalogue/id_114.html
@@ -8968,6 +8995,10 @@
 3B 8F 80 01 56 69 6E 50 61 79 53 79 73 20 50 75 72 73 65 2F
 	JCOP (Other)
 
+3B 8F 80 01 57 69 4C 4C 55 00 0B 00 00 00 00 20 22 01 28 45
+	T-Bank T-Pay Black MIR card (Bank)
+	https://www.tbank.ru/cards/debit-cards/tinkoff-black/foreign/eng/
+
 3B 8F 80 01 57 69 4C 4C 57 00 00 00 00 00 00 20 19 03 28 75
 	Mastercard Debit card issued by Industrial and Commercial Bank of China (Contactless) (Bank)
 	https://www.icbc.com.cn/
@@ -9329,11 +9360,15 @@
 	https://www.wtp.waw.pl/en/warsaw-city-card/
 	Medellin Civica Card (Transport)
 	https://civica.metrodemedellin.gov.co/
+	fluo 67 Billet sans contact (Rechargeable) (Transport)
+	https://www.ctbr67.fr/tarifs/billettique-fluo-grandest-67/billet-sans-contact/
 
 3B 8F 80 01 80 4F 0C A0 00 00 03 06 03 00 02 00 00 00 00 69
 	RFID - ISO 14443 Type A - NXP Mifare card with 4k EEPROM
 	OV Chipkaart
 	https://www.ov-chipkaart.nl/home.htm
+	Podorozhnik Electronic Card Saint Petersburg (Transport)
+	https://podorozhnik.spb.ru/
 
 3B 8F 80 01 80 4F 0C A0 00 00 03 06 03 00 03 00 00 00 00 68
 	RFID - ISO 14443 Type A - NXP Mifare Ultralight or UltralightC
@@ -9343,6 +9378,8 @@
 	https://www.t-l.ch/abos-billets/billets/carte-prepayee
 	Gamestate rechargable play card (Other)
 	https://shop.gamestate.com/
+	Istanbul Limited Pass Ticket (Transport)
+	https://istanbulkart.istanbul/kartlarimiz#S%C4%B1n%C4%B1rl%C4%B1%20Kullan%C4%B1ml%C4%B1%20Bilet/%C3%BC%C3%A7ge%C3%A7
 
 3B 8F 80 01 80 4F 0C A0 00 00 03 06 03 00 03 00 00 00 00 6A
 	Chase bank  (Bank)
@@ -9428,6 +9465,8 @@
 3B 8F 80 01 80 4F 0C A0 00 00 03 06 0B 00 13 00 00 00 00 70
 	Discovery kit for M24LR04E
 	http://www.st.com/m24lr04e-discovery
+	SwissPass (Transport)
+	https://www.swisspass.ch/
 
 3B 8F 80 01 80 4F 0C A0 00 00 03 06 0B 00 14 00 00 00 00 77
 	Philips ICode
@@ -11212,6 +11251,9 @@
 	NTT docomo FOMA(W-CDMA) GE02(Japan Gemplus) Green SIM (Telecommunication)
 	https://ja.wikipedia.org/wiki/%E3%83%89%E3%82%B3%E3%83%A2UIM%E3%82%AB%E3%83%BC%E3%83%89
 
+3B 9F 95 80 1F C3 80 31 A0 73 BE 21 13 67 29 02 07 29 05 00 00 DF
+	TMobile CZ Card (Telecommunication)
+
 3B 9F 95 80 1F C3 80 31 A0 73 BE 21 13 67 47 01 03 01 02 00 00 99
 	T-Mobile (UK) SIM
 	Fresh Mobile (UK) SIM
@@ -12367,6 +12409,9 @@
 
 3B 9F 96 80 1F C7 80 31 E0 73 FE 21 1B 64 41 50 31 00 82 90 00 E1
 	telcel sim card (Telecommunication)
+
+3B 9F 96 80 1F C7 80 31 E0 73 FE 21 1B 64 41 53 92 00 82 90 00 41
+	MTN (Telecommunication)
 
 3B 9F 96 80 1F C7 80 31 E0 73 FE 21 1B 64 41 63 32 00 82 90 00 D1
 	Fido SIM card, Canada (Telecommunication)
@@ -14632,6 +14677,8 @@
 3B E6 00 FF 81 31 FE 45 80 64 0C 70 00 00 8A
 	AEON Credit Card (Bank)
 	https://www.aeon.co.jp/card/lineup/
+	GAICA Prepaid Card (discontinued) (Bank)
+	https://www.gaica.jp/
 
 3B E7 00 00 81 31 FE 42 00 63 95 31 05 90 00 B9
 	Chunghwa Post Co., Ltd. Visa Debit Card (Bank)
@@ -15329,7 +15376,7 @@
 	Eutron Digipass 860 (reader + card token)
 
 3B F5 13 00 00 10 00 20 63 CB 12 A1
-	French ID Card 2021 (eID) (eID)
+	French ID Card 2021 (eID)
 	https://ants.gouv.fr/nos-missions/les-titres-produits-par-l-ants/les-documents-d-identite/la-puce-de-la-nouvelle-carte-nationale-didentite
 
 3B F5 13 00 00 10 00 20 63 CB 12 C1
@@ -15496,6 +15543,8 @@
 3B F7 11 00 01 40 96 70 70 0A 0E 6C B6 D6 90 00
 	Canal Digitaal (Pay TV)
 	http://webshop.canaldigitaal.nl/nl/smartcards-2
+	CANAL (Pay TV)
+	https://boutique.canalplus.com/offres-canalsat
 
 3B F7 11 00 01 40 96 70 70 17 0E 6C B6 D6
 	Canal Satellite card (VERSION 7.1 SYSTEM / SECA2)
@@ -15890,6 +15939,10 @@
 3B FA 13 00 FF 91 01 31 FE 00 00 31 C1 73 C8 40 00 00 90 00 D2
 	cryptnox smart card (Other)
 	https://cryptnox.com/how-to-use-cryptnox-fido2-smartcard/
+
+3B FA 13 00 FF 91 01 31 FE 00 4A 33 52 34 35 32 44 4E 47 52 4E
+	J3R452 – JCOP 4.5 Smart Card (JavaCard)
+	https://dangerousthings.com/products/j3r452-jcop-4-5-smart-card
 
 3B FA 13 00 FF 91 81 31 FE 47 80 12 39 2F 31 C0 73 C7 01 49 07
 	MITSUBISHI Standard-9M (PKI)
@@ -16288,6 +16341,10 @@
 3B FD 13 00 FF 10 00 00 31 C1 73 C8 40 00 52 A3 7B 00 90 00
 	Payoneer Card - USD Currency (Bank)
 	https://payoneer.custhelp.com/app/answers/detail/a_id/18226/~/account-with-card---faq
+
+3B FD 13 00 FF 10 00 00 31 C1 73 C8 40 00 52 B5 3C 00 90 00
+	Chase Amazon Prime Visa (Bank)
+	https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards
 
 3B FD 13 00 FF 10 00 00 31 C1 73 C8 40 00 52 B9 69 00 90 00
 	Chase Sapphire Preferred Credit Card (Bank)
@@ -16848,6 +16905,10 @@
 	SafeNet AT SC650 V4.0 02/2018 (PKI)
 	https://www.safenetat.com/Solutions/Enterprise-Security/high-assurance-authentication/sc650/
 
+3B FF 18 00 00 81 01 00 00 03 00 00 20 39 09 02 77 34 07 06 2C 17 0F
+	TOKEN2 Molto2v2,T2-72, Molto-2-v2 Multi-profile TOTP Programmable hardware token (Other)
+	https://www.token2.com/products/molto-2-v2-multi-profile-totp-programmable-hardware-token
+
 3B FF 18 00 00 81 01 86 8E 00 14 60 00 60 32 32 38 38 34 37 31 35 7C
 	Token2 (PKI)
 
@@ -16857,6 +16918,10 @@
 3B FF 18 00 00 81 01 86 8E 00 16 60 00 60 38 32 32 38 35 39 33 38 7E
 	token2 fido2 physical security key (PKI)
 	https://www.token2.com/products/pin-mini-c-release3-1-fido2-u2f-and-totp-security-key-with-pin-complexity
+
+3B FF 18 00 00 81 01 86 8E 00 26 60 00 60 30 37 34 36 31 30 36 39 42
+	TOKEN2 FIDO2 Security Key (0026) PIN+ Release3.1 T2F2PINPlusRel3.1 (Other)
+	https://www.token2.ch/shop/product/token2-t2f2-pin-release3.1-piv-fido2-u2f-and-totp-security-key-with-pin-complexity-feature
 
 3B FF 18 00 00 81 01 86 8E 00 26 60 00 60 32 33 34 36 35 33 34 36 4E
 	TOKEN2 FIDO2 Security Key (PKI)
@@ -18177,6 +18242,10 @@
 3F 77 18 00 00 D3 8A 42 01 64 90 00
 	Satellite decoder card for TV Vlaanderen (Other)
 	https://www.tv-vlaanderen.be
+	BIS TV (Pay TV)
+	https://www.bis.tv/
+	TNTSAT (Pay TV)
+	https://www.tntsat.tv/
 
 3F 77 18 00 00 DA AC 41 14 64 90 00
 	Fransat PC7 (Pay TV)
