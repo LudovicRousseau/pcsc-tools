@@ -5933,6 +5933,10 @@
 	Hangzhou HDTV V4.0 Subscription Card (Pay TV)
 	https://www.wasu.com/
 
+3B 7F 13 00 00 57 69 4C 4C 55 00 0B 00 00 00 00 20 24 04 09
+	China Merchants Bank (CMB) Debit Mastercard (Bank)
+	https://www.cmbchina.com/
+
 3B 7F 13 00 00 80 31 C0 52 02 0F 64 02 B3 02 70 83 83 90 00
 	Banco Bradesco ELO (Brazil) (Bank)
 
